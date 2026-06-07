@@ -8,8 +8,7 @@ import uuid
 from typing import Any, Dict, Optional
 from datetime import datetime, timezone
 
-from config import JSONRPC_VERSION
-
+from src.config import JSONRPC_VERSION
 
 def create_message(
     method: str,
