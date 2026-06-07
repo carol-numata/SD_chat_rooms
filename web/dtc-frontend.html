@@ -444,10 +444,7 @@ function onDisconnected(){
 
 /* ════════ Handlers de eventos ════════ */
 function handleEvent(ev){
- if (ev.my_uuid && ME.uuid && ME.uuid !== 'local' && ev.my_uuid !== ME.uuid) {
-        console.warn('⚠ Ignorando evento de outro nó (my_uuid diferente):', ev.my_uuid, 'meu:', ME.uuid);
-        return;
-    }
+
   switch(ev.type){
     case 'state': {
       if(ev.node){ ME=ev.node; }
